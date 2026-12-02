@@ -1,41 +1,44 @@
-# 🏥 Hospital Management System
+# Hospital Management System
 
-A full-stack web application built to digitize and streamline day-to-day hospital operations—from patient registration and doctor scheduling to appointment booking, medical records, and billing.
+Frontend web application built with React, Vite, Bootstrap 5, and Chart.js for hospital management workflows.
 
----
+## Modules & Features
+- **Authentication:** Login screen for hospital staff/admin access.
+- **Dashboard Overview:** Summary metrics and charts built with Chart.js.
+- **Patient Management:** Add, view, update, and manage patient records.
+- **Doctor Management:** Manage doctor profiles, specializations, schedules, and consultation details.
+- **Department Management:** Organize departments and related details.
+- **Medical Records, Billing & Reports:** Views and workflows for medical records, billing, and operational reports.
+- **Profile:** User/account profile section.
 
-## 🚀 Key Features & Modules
+## Tech Stack
+- React, Vite, JavaScript (ES6+), HTML5, CSS3
+- Bootstrap 5, Chart.js
+- Git, GitHub, VS Code
 
-- **Admin Authentication:** Secure login system for hospital administrators.
-- **Interactive Dashboard:** Real-time overview with visual charts (patients, doctors, appointments, and monthly reports) powered by Chart.js.
-- **Patient Management:** Complete CRUD operations to add, view, update, and delete patient profiles (including blood group, age, contact, and gender).
-- **Doctor Management:** Manage doctor profiles, specializations, consultation fees, working days, and timings.
-- **Appointment Scheduling:** Book and track appointments between patients and doctors.
-- **Department Management:** Organize hospital departments with floor details and descriptions.
-- **Billing & Medical Records:** Maintain patient medical histories and manage billing records.
-- **Reports:** Generate visual hospital performance and operational reports.
+> Note: This repository currently contains the frontend application. Backend integration/repository can be added separately if needed.
 
----
+## Setup & Scripts
+Install dependencies and run the development server:
 
-## 🛠️ Tech Stack
+```bash
+npm install
+npm run dev
+```
 
-### Frontend
-- **React JS (Vite)** – Component-based UI with React Hooks (`useState`, `useEffect`) and React Router
-- **Bootstrap 5** – Responsive layout, grid system, forms, cards, and tables
-- **Chart.js** – Data visualization and analytics graphs
-- **HTML5, CSS3, JavaScript (ES6+)**
+Build for production:
 
-### Backend & Database
-- **Java & Spring Boot** – RESTful API development and business logic
-- **Spring Data JPA & Hibernate** – ORM and database operations
-- **MySQL** – Relational database (`hospital`) for persistent storage
+```bash
+npm run build
+```
 
-### Tools
-- VS Code, IntelliJ IDEA / Eclipse, Postman, Maven, Git & GitHub
+Preview production build:
 
----
+```bash
+npm run preview
+```
 
-## 🏗️ System Architecture
-
-```text
-React JS (Frontend)  <--->  REST API (JSON / HTTP)  <--->  Spring Boot (Backend)  <--->  MySQL Database
+## Author
+- **Om Rajendra Raut**
+- GitHub: [github.com/Onam45](https://github.com/Onam45)
+- LinkedIn: [linkedin.com/in/om-raut-6b034231a](https://www.linkedin.com/in/om-raut-6b034231a)
