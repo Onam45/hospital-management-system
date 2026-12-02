@@ -1,0 +1,198 @@
+.department-page {
+  padding: 30px;
+  background: #f8fafb;
+  min-height: calc(100vh - 70px);
+}
+
+.department-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 28px;
+}
+
+.department-top h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #17202a;
+}
+
+.department-top p {
+  margin: 7px 0 0;
+  color: #7b8794;
+  font-size: 14px;
+}
+
+.add-department-btn {
+  height: 40px;
+  padding: 0 17px;
+  border: none;
+  border-radius: 8px;
+  background: #167c58;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.department-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.department-card {
+  background: white;
+  border: 1px solid #e2e8eb;
+  border-radius: 12px;
+  padding: 20px;
+  min-height: 180px;
+}
+
+.department-card-top {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.department-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  background: #e6f4ef;
+  color: #167c58;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.department-card h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #1f2933;
+}
+
+.department-card-top p {
+  margin: 5px 0 0;
+  font-size: 12px;
+  color: #7b8794;
+}
+
+.department-doctor-count {
+  margin-top: 22px;
+  font-size: 12px;
+  color: #66727d;
+  font-weight: 600;
+}
+
+.department-description {
+  margin-top: 12px;
+  color: #7b8794;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Modal */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(23, 32, 42, 0.42);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.department-modal {
+  width: 430px;
+  background: white;
+  border-radius: 13px;
+  padding: 24px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.18);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #1f2933;
+}
+
+.close-btn {
+  border: none;
+  background: transparent;
+  font-size: 25px;
+  color: #7b8794;
+  cursor: pointer;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  font-size: 12px;
+  color: #4b5563;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+  border: 1px solid #dbe2e6;
+  border-radius: 7px;
+  padding: 10px 11px;
+  outline: none;
+  font-size: 13px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.form-group input {
+  height: 40px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #167c58;
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.cancel-btn,
+.save-btn {
+  height: 39px;
+  padding: 0 16px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cancel-btn {
+  border: 1px solid #d8e0e4;
+  background: white;
+  color: #4d5963;
+}
+
+.save-btn {
+  border: none;
+  background: #167c58;
+  color: white;
+}
